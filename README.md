@@ -179,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0124-binary-tree-maximum-path-sum](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0200-number-of-islands) |
+| [0226-invert-binary-tree](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0543-diameter-of-binary-tree) |
 ## Breadth-First Search
@@ -187,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0200-number-of-islands) |
+| [0226-invert-binary-tree](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0226-invert-binary-tree) |
 ## Union-Find
 |  |
 | ------- |
@@ -343,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0110-balanced-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0199-binary-tree-right-side-view) |
+| [0226-invert-binary-tree](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
@@ -352,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0110-balanced-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0199-binary-tree-right-side-view) |
+| [0226-invert-binary-tree](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0543-diameter-of-binary-tree) |
 ## DP on Trees
