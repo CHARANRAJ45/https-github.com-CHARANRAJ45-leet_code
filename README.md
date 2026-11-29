@@ -138,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0209-minimum-size-subarray-sum](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0704-binary-search) |
 ## Bit Manipulation
 |  |
@@ -375,4 +376,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
