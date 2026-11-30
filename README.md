@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0152-maximum-product-subarray) |
+| [0169-majority-element](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0209-minimum-size-subarray-sum) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0142-linked-list-cycle-ii) |
+| [0169-majority-element](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0242-valid-anagram) |
@@ -124,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0018-4sum) |
 | [0088-merge-sorted-array](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0268-missing-number) |
@@ -153,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0383-ransom-note) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Geometry
@@ -272,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0169-majority-element) |
 ## Linked List
 |  |
 | ------- |
@@ -386,4 +391,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0278-first-bad-version) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
