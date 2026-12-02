@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0048-rotate-image) |
+| [0067-add-binary](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0067-add-binary) |
 | [0189-rotate-array](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0268-missing-number) |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0231-power-of-two) |
@@ -174,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0054-spiral-matrix) |
+| [0067-add-binary](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0067-add-binary) |
 | [0735-asteroid-collision](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0735-asteroid-collision) |
 | [1441-build-an-array-with-stack-operations](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/1441-build-an-array-with-stack-operations) |
 | [1929-concatenation-of-array](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/1929-concatenation-of-array) |
@@ -265,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0022-generate-parentheses) |
+| [0067-add-binary](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0383-ransom-note) |
