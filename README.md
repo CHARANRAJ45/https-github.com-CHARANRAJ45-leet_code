@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0048-rotate-image) |
 | [0067-add-binary](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0067-add-binary) |
+| [0070-climbing-stairs](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0268-missing-number) |
@@ -210,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0152-maximum-product-subarray) |
@@ -399,4 +401,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0169-majority-element) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/CHARANRAJ45/https-github.com-CHARANRAJ45-leet_code/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
